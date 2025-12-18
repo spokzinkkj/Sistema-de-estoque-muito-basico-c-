@@ -1,0 +1,34 @@
+{
+    "produtos": {
+        "0": {
+            "estoque": 15,
+            "nome": "leite",
+            "valor": 7.5
+        },
+        "1": {
+            "estoque": 20,
+            "nome": "arroz",
+            "valor": 25.0
+        },
+        "2": {
+            "estoque": 100,
+            "nome": "bolacha-de-sal",
+            "valor": 5.0
+        },
+        "3": {
+            "estoque": 50,
+            "nome": "waffer",
+            "valor": 7.0
+        },
+        "4": {
+            "estoque": 40,
+            "nome": "refrigerante",
+            "valor": 10.9
+        },
+        "5": {
+            "estoque": 40,
+            "nome": "bolacha-salgada",
+            "valor": 6.0
+        }
+    }
+}
