@@ -12,7 +12,7 @@ int main()
 	double valor;
 	while (true) {
 		system("cls");
-		std::cout << "MENU PRINCIPAL - GERENCIADOR DE PRODUDOS\n\n[1]. Criar produto\n[2]. Excluir um produto\n[3]. Procurar produto\n[4]. Pegar ID de um produto\n[5]. Adicionar estoque\n[6]. Remover estoque\n[7]. Alterar valor\n[8]. Vizualizar estoque\n[9]. Listar produtos\n[?] Escolha: ";
+		std::cout << "MENU PRINCIPAL - GERENCIADOR DE PRODUTOS\n\n[1]. Criar produto\n[2]. Excluir um produto\n[3]. Procurar produto\n[4]. Pegar ID de um produto\n[5]. Adicionar estoque\n[6]. Remover estoque\n[7]. Alterar valor\n[8]. Vizualizar estoque\n[9]. Listar produtos\n[?] Escolha: ";
 		std::cin >> option;
 
 		switch (option)
@@ -72,3 +72,4 @@ int main()
 		}
 	}
 }
+
